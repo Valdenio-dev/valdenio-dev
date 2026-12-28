@@ -1,20 +1,20 @@
-<div align="center">
+![Lucas Valdênio](./valdenio.gif)
 
-# Lucas Valdênio
+<h3 align="center">
+  Backend Development | Golang
+</h3>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=3000&pause=1000&color=00ADD8&center=true&vCenter=true&width=500&lines=Software+Developer;Learning+Go+%F0%9F%90%B9;Backend+Development;One+commit+at+a+time." />
-
-</div>
+<p align="center">
+  Go • PostgreSQL • HTMX • Docker • Linux
+</p>
 
 ---
 
-### 👨‍💻 About me
+## 👨‍💻 About me
 
-I'm a Brazilian software developer currently focused on learning Go
-and exploring backend development.
+I'm a Brazilian software developer currently focused on learning Go and exploring backend development, APIs and databases.
 
-This is where I document my learning journey, practice new concepts
-and build projects from scratch.
+This is where I document my learning journey, practice new concepts and build projects from scratch.
 
 ```go
 package main
@@ -25,10 +25,12 @@ func main() {
     developer := struct {
         Name     string
         Location string
+        Focus    string
         Learning []string
     }{
         Name:     "Lucas Valdênio",
-        Location: "Brazil",
+        Location: "Pernambuco, Brazil",
+        Focus:    "Backend Development",
         Learning: []string{"Go", "HTMX", "PostgreSQL"},
     }
 
@@ -36,32 +38,40 @@ func main() {
 }
 ```
 
-### 🛠️ Technologies & Tools
+## 🛠️ Technologies & Tools
 
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=go,htmx,postgres,docker,git,github,linux,vscode&theme=dark" />
-
-</div>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=go,htmx,postgres,docker,git,github,linux,vscode&theme=dark"/>
+</p>
 
 ---
 
-### 📊 GitHub Stats
+## 📚 Currently Learning
 
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Valdenio-dev&show_icons=true&theme=transparent&title_color=00ADD8&icon_color=00ADD8&text_color=8B949E&hide_border=true" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Valdenio-dev&layout=compact&theme=transparent&title_color=00ADD8&text_color=8B949E&hide_border=true" />
-
-</div>
+- Building RESTful APIs with Go
+- Database design with PostgreSQL
+- Server-side rendering with HTMX
+- Docker and containerization
+- Data structures and algorithms
+- Software architecture and clean code
 
 ---
 
-<div align="center">
+## 📊 GitHub Stats
 
-### Keep learning. Keep building.
+<p align="center">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Valdenio-dev&theme=github_dark"/>
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Valdenio-dev&theme=github_dark"/>
+</p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=00ADD8&height=100&section=footer" width="100%" />
+---
 
-</div>
+## 📈 Contribution Activity
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Valdenio-dev&bg_color=0d1117&color=ffbf46&line=00add8&point=ffbf46&area=true&hide_border=true&custom_title=Contribution%20Activity"/>
+</p>
+
+---
+
+![Footer](./footer.gif)
